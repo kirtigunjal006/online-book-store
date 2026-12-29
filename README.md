@@ -16,3 +16,9 @@ a simple online platform to explore and buy books
 - Samiksha
 - Kirti
 - Anushka
+## shopping cart
+# discription
+this page manage is selected books
+# features
+- add books to cart
+- check total price
